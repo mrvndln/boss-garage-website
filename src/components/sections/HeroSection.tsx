@@ -33,7 +33,7 @@ export default function HeroSection() {
       {/* LEFT */}
 
       <motion.div variants={fadeLeft} initial="hidden" animate="visible">
-        <div className="inline-flex rounded-full border border-orange-500/30 bg-orange-500/10 px-4 py-2 text-sm text-orange-400 backdrop-blur">
+        <div className="inline-flex rounded-full border border-orange-500/30 bg-orange-500/15 px-4 py-2 text-sm text-orange-400 backdrop-blur">
           {HERO.badge}
         </div>
 
@@ -87,11 +87,13 @@ export default function HeroSection() {
       >
         <Image
           src="/images/hero/hero-car.webp"
-          alt="Boss Garage"
+          alt="Boss Garage showroom featuring premium automotive installations"
           width={700}
           height={850}
           priority
-          className="rounded-3xl border border-zinc-800 object-cover shadow-2xl"
+          loading="eager"
+          sizes="(max-width: 1024px) 100vw, 50vw"
+          className="rounded-3xl border border-white/10 object-cover shadow-2xl"
         />
 
         <motion.div

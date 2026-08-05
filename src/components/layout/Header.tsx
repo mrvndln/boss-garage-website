@@ -11,6 +11,7 @@ import MobileMenu from "./MobileMenu";
 
 import { NAVIGATION } from "@/constants/navigation";
 import { SITE } from "@/constants/site";
+import Image from "next/image";
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -40,14 +41,16 @@ export default function Header() {
         <Container className="flex h-20 items-center justify-between">
           {/* Logo */}
 
-          <Link href="/" className="flex flex-col leading-none">
-            <span className="font-heading text-3xl tracking-wide">
-              {SITE.shortName}
-            </span>
-
-            <span className="text-sm tracking-[0.35em] text-orange-500">
-              {SITE.shortNameSubLabel} | {SITE.address.province}
-            </span>
+          <Link href="/" className="flex shrink-0 items-center">
+            <Image
+              src="/logo/logo.png"
+              alt={SITE.name}
+              width={260}
+              height={130}
+              priority
+              sizes="340px"
+              className="h-28 pt-2 w-auto object-contain transition-all duration-300 lg:h-40"
+            />
           </Link>
 
           {/* Desktop Navigation */}
