@@ -1,4 +1,9 @@
-export const NAVIGATION = [
+export interface NavigationItem {
+  label: string;
+  href: string;
+}
+
+export const NAVIGATION: NavigationItem[] = [
   {
     label: "Home",
     href: "#home",
@@ -8,12 +13,20 @@ export const NAVIGATION = [
     href: "#services",
   },
   {
-    label: "Gallery",
+    label: "Our Work",
     href: "#gallery",
   },
   {
-    label: "About",
+    label: "Why Choose Us",
     href: "#about",
+  },
+  {
+    label: "Process",
+    href: "#process",
+  },
+  {
+    label: "Testimonials",
+    href: "#testimonials",
   },
   {
     label: "Contact",
