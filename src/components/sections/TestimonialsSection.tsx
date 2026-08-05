@@ -15,14 +15,14 @@ export default function TestimonialsSection() {
     <section id="testimonials" className="py-32">
       <Container>
         <SectionTitle
-          badge="TESTIMONIALS"
-          title="Trusted by Car Owners"
-          description="Customer satisfaction is our top priority. Here's what some of our clients have to say."
+          badge="CUSTOMER REVIEWS"
+          title="Trusted by Car Owners Across Pangasinan"
+          description="From Android head units and premium audio systems to ceramic coatings and lighting upgrades, we take pride in delivering quality workmanship and exceptional customer service."
           align="center"
         />
 
         <motion.div
-          className="mt-20 grid gap-8 lg:grid-cols-3"
+          className="mt-20 grid gap-8 md:grid-cols-2 xl:grid-cols-4"
           variants={staggerContainer}
           initial="hidden"
           whileInView="visible"
